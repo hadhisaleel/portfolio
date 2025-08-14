@@ -1,0 +1,242 @@
+*{
+    margin: 0px;
+    font-family: "Exo 2", sans-serif;
+    box-sizing: border-box;
+}
+#container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100px;
+}
+.logo{
+    width: 150px;
+    height: 120px;
+}
+.list-item{
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+}
+.link{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+}
+.link:hover{
+    text-decoration: underline;
+    color: red; 
+}
+.homecontent{
+    margin: 13% 0px 0px 8%;
+}
+#username{
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-family: "Andada+Pro";
+}
+#lname{
+    color: orange;
+}
+#userdetails{
+    line-height: 1.2;
+}
+#download{
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    display: inline-block;
+    padding: 10px;
+    margin-top: 30px;
+}
+.homeimage{
+    width: 45%;
+    height: 75%;
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+}
+.group1{
+    height: 100%;
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 1s, left 2s;
+}
+.homeimage:hover #shape{
+    bottom: 80px;
+}
+.homeimage:hover #girl{
+left: 40%;
+}
+#about{
+    margin: 15% 8% 0px 8%;
+}
+.sectionHead{
+    text-align: center;
+}
+.mainHead{
+    font-size: 30px;
+}
+.subHead{
+    font-size: 20px;
+    color: green;
+}
+.aboutBody{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+    align-items: center;
+}
+.aboutImg>Img{
+    width: 90%;
+}
+.aboutContent{
+    font-size: 20px;
+    text-align: justify;
+   
+}
+.information{
+    margin-top: 1.3rem;
+}
+.infobox{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.infobox>span{
+    margin-left: 1rem;
+}
+#skill{
+    margin: 8% 8% 0px 8%;
+}
+#mySkillImg{
+    width: 100%;
+}
+ .skillcontent{
+   display: grid;
+   grid-template-columns: repeat(2,1fr);
+   gap: 2rem;
+   margin-top: 20px;
+   align-items: center;
+ }
+ .bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0px;
+    position: relative;
+ }
+ .barhead.barpersentag{
+    font-weight: 500;
+    font-size: 1rem;
+
+ }
+ .basebar{
+    background-color: black;
+    height: 0.5rem;
+    width: 100%;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+ }
+ .htmlbar{
+    background-color: rgb(243, 190, 16);
+    width: 92%;
+ }
+  .cssbar{
+    background-color: rgb(243, 190, 16);
+    width: 88%;
+ }
+  .jsbar{
+    background-color: rgb(243, 190, 16);
+    width: 82%;
+ }
+  .reactbar{
+    background-color: rgb(243, 190, 16);
+    width: 72%;
+ }
+ #contact{
+    margin: 8% 8% 0px 8%;
+}
+.iconcollection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+.icon{
+    /* border: solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+}
+.icon:hover{
+  background-image: linear-gradient(to bottom right,yellow,
+  rgb(70, 68, 68),brown
+   )
+}
+.brands{
+   color: #000;
+   font-size: 30px;
+}
+.icon:hover .brands{
+    color: white;
+    animation: rotate 4s;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(30deg);
+    }
+    20%{
+        transform: rotate(-30deg);
+    }
+    40%{
+        transform: rotate(30deg);
+    }
+    60%{
+        transform: rotate(-30deg);
+    }
+    80%{
+        transform: rotate(30deg);
+    }
+    100%{
+        transform: rotate(-30deg);
+    }
+    
+}
+footer{
+    margin: 8%;
+}
+#copyright{
+    font-weight: 600;
+    text-align: center;
+}
+.upArrow{
+    float: right;
+    margin: -40px 30px 30px 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: aqua;
+    border-radius: 10px;
+}
+ 
